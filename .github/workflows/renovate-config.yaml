@@ -11,7 +11,7 @@ jobs:
     name: Renovate config validator
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/renovatebot/renovate:45.6.0@sha256:7ade80da764bf37c73da80bed54df334f90b071356e66a374dcf482a1d8dbfdc
+      image: ghcr.io/renovatebot/renovate:45.6.1@sha256:af4fc959e6e8643c7b19b210d09f0d3d682b0f2a1f60e1a34c86a6d826024268
       # github hosted runners are running as `1001:127` (ubuntu:docker)
       options: -u 1001:0 --group-add 1000 --group-add 12021 --group-add 127
     steps:
