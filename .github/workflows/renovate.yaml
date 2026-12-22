@@ -34,7 +34,7 @@ jobs:
           docker-cmd-file: .github/renovate-entrypoint.sh
           env-regex: "^(?:RENOVATE_\\w+|LOG_\\w+|GITHUB_COM_TOKEN|NODE_OPTIONS|NO_COLOR|(?:HTTPS?|NO)_PROXY|(?:https?|no)_proxy)$"
           # renovate: datasource=docker depName=ghcr.io/renovatebot/renovate
-          renovate-version: 45.48.0@sha256:ec272c7da88a2a2c3e1731fee42fbf556a2a7d12e19adca954716dc9a181218f
+          renovate-version: 45.48.2@sha256:68179876f7a3c315bebb893905f7db630953f6d06b8b74ea2f27751e21594f97
           token: ${{ steps.app-token.outputs.token }}
       - name: Upload Renovate logs to Backblaze bucket
         env:
